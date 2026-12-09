@@ -17,3 +17,5 @@ data/raw/
 
 # Temporary experiment outputs
 *_quick/
+
+.vscode/
