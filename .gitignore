@@ -20,8 +20,6 @@ data/raw/
 
 .vscode/
 
-.claude/
-.agents/
 # AI-ассистенты (создаёт streamlit skills)
 .claude/
 .agents/
