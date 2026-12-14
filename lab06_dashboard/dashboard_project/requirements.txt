@@ -1,0 +1,10 @@
+streamlit>=1.40.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.18.0
+scikit-learn>=1.3.0
+tensorflow>=2.16.0   # модель ЛР4 сохранена в формате .keras (Keras 3)
+joblib>=1.3.0
+pyarrow>=14.0.0       # чтение parquet (тестовый файл ЛР5)
+pillow>=10.0.0        # загрузка снимков (ЛР3)
+# imbalanced-learn>=0.12  # нужен только для train_lab_models.py (SMOTE при переобучении ЛР2)
